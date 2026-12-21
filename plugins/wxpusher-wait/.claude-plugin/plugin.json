@@ -1,0 +1,25 @@
+{
+  "name": "wxpusher-wait",
+  "version": "0.1.0",
+  "description": "Get a fixed WxPusher reminder when Claude Code raises a permission-prompt notification. Decisions stay in your terminal.",
+  "author": {
+    "name": "WxPusher"
+  },
+  "homepage": "https://wxpusher.zjiecode.com/",
+  "repository": "https://github.com/cicdworker/claude-wxpusher-alert",
+  "keywords": [
+    "wxpusher",
+    "notifications",
+    "hooks",
+    "permission-prompt"
+  ],
+  "userConfig": {
+    "spt": {
+      "type": "string",
+      "title": "WxPusher SPT",
+      "description": "Personal push token from WxPusher > Me > SPT. Used only for fixed permission reminders.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

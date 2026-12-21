@@ -1,0 +1,15 @@
+{
+  "name": "cicdworker-notices",
+  "owner": {
+    "name": "WxPusher"
+  },
+  "plugins": [
+    {
+      "name": "wxpusher-wait",
+      "source": "./plugins/wxpusher-wait",
+      "description": "One fixed-text WxPusher reminder for a Claude Code permission prompt.",
+      "category": "productivity"
+    }
+  ],
+  "description": "Independent notification plugins maintained by the WxPusher team."
+}
